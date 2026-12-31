@@ -1,0 +1,68 @@
+body{color:#2b2b2b;
+    background:#fbf8f1;
+    max-width:800px;
+    margin:0 auto;
+    padding:40px 20px;
+    line-height:1.7;
+    font-size:18px;
+    line-height:1.7;}
+
+
+.header-icon{
+    font: Georgia, serif;
+    text-align:center;
+    margin-left:auto;
+    margin-right:auto;}
+
+ .header-icon h1{
+    margin-bottom: 50px;
+ margin-top: 100px;}
+
+.header-icon h2{
+    font: Georgia, serif;
+    font-size:20px;
+    margin-left: -5px;
+    margin-bottom: 100px;
+     margin-top: 100px;
+}
+
+    .header-icon h3{
+    font: Georgia, serif;margin-top:100px;
+    text-align:center;margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;}
+
+    .canvas{display:block;
+    margin-left:auto;
+    margin-right:auto;}
+
+    .app{ font-family: sans-serif;
+     max-width: 800px; 
+     margin:0;
+    padding: 20px;}
+
+    .deck{display:flex;
+        flex-wrap:wrap; 
+        gap:16px}
+
+    .card{background:#a9f88e;
+        color:#462222;
+        margin-left:190px;
+        margin-bottom:50px;
+        border-radius:12px;
+        padding:50px;width: 50%;
+        align-items:center;}
+
+.question{font-weight:bold;
+    margin: 0 0 12px;}
+
+.answer{color:#005326;
+     margin:0;}
+
+    .header-icon h1::after,.header-icon h3::after{content:"";display:block;
+  width:60px;height:4px;background:#c99a2e;margin:12px auto 0;}
+
+
+
+
